@@ -78,6 +78,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: darkColors.border,
     marginRight: spacing.md,
+    overflow: "hidden",
   },
   avatarImage: {
     width: "100%",
